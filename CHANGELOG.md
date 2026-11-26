@@ -12,6 +12,7 @@ Todas las versiones destacadas de este proyecto se documentan en este archivo.
 - Build estático (`-static -static-libgcc -static-libstdc++`) para que el ejecutable no dependa de `libstdc++-6.dll` ni de otros DLL de MinGW.
 - Captura de evidencia `capturas/combate_consola.png`.
 - Copia de respaldo del workflow de sincronización guardada fuera del repositorio; GitLab se sincroniza manualmente.
+- Documentación formal: informe APA v7 con los cuatro títulos exigidos, cuestionario técnico, referencias y registro de que la actividad fue individual; manual del programador y manual del usuario.
 
 ### Cambiado
 

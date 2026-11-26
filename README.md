@@ -38,7 +38,11 @@ juegodenaves/
     └── manuales/
 ```
 
-> La documentación formal (Informe APA v7 y manuales) se entrega por separado según la consigna de la actividad.
+La documentación formal está incluida en `docs/`:
+
+- `docs/InformeEEST1_LPR2026_ACT08_G03_v1.0.0.pdf` — informe APA v7 (Introducción, Desarrollo, Conclusión y Referencias), con el cuestionario técnico y la aclaración de que la actividad se realizó de forma individual.
+- `docs/manuales/manual_programador_v1.0.0.pdf` — arquitectura, compilación, clases y solución de problemas.
+- `docs/manuales/manual_usuario_v1.0.0.pdf` — controles, HUD, puntaje y uso del juego.
 
 ## Compilación y ejecución
 
