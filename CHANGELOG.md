@@ -17,3 +17,5 @@ Todas las versiones destacadas de este proyecto se documentan en este archivo.
 
 - Encapsulamiento reforzado: el constructor de `Nave` rechaza vidas negativas y `reducirVida()` nunca baja de cero.
 - Se liberan los asteroides reemplazados para evitar fugas de memoria.
+- Estructura ajustada exactamente a la consigna: `docs/` con los tres archivos PDF (placeholders vacíos, sin contenido de documentación) y sin `.gitkeep` ni `.github/`.
+- El `.md` de la actividad se movió fuera del repositorio por no figurar en la estructura obligatoria.
