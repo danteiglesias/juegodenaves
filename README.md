@@ -55,12 +55,14 @@ El código usa `windows.h` y `conio.h`, por lo que requiere Windows.
 
 ## Sincronización con GitLab
 
-El workflow `.github/workflows/sync-gitlab.yml` refleja automáticamente cada `push` a `main` hacia GitLab. Configurá en GitHub estos *secrets* del repositorio antes del primer push:
+La sincronización se hace manualmente, sin workflow:
 
-- `GL_REPO_URL`: URL HTTPS completa del repo en GitLab (ej. `https://gitlab.com/tu-usuario/juegodenaves.git`).
-- `GL_TOKEN`: token de acceso personal de GitLab con permiso `write_repository`.
+```powershell
+git remote add gitlab https://gitlab.com/TU-USUARIO/juegodenaves.git
+git push gitlab main
+```
 
-El primer push a GitHub se hace con las credenciales del usuario; el push a GitLab lo realiza el workflow.
+El push a GitHub se hace con tus credenciales; el push a GitLab se ejecuta con tu token/cuenta de GitLab.
 
 ## Enlaces
 
