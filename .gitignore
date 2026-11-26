@@ -1,0 +1,20 @@
+# Binarios y artefactos de compilación
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.a
+*.lib
+
+# Editores / IDE
+.vscode/
+.idea/
+
+# Archivos generados en tiempo de ejecución
+record_puntaje.txt
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store

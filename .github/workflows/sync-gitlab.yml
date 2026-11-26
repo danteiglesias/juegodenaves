@@ -1,0 +1,30 @@
+name: Sync a GitLab
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    name: Reflejar rama principal en GitLab
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio de GitHub
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Enviar espejo a GitLab
+        env:
+          GL_REPO_URL: ${{ secrets.GL_REPO_URL }}
+          GL_TOKEN: ${{ secrets.GL_TOKEN }}
+        run: |
+          if [ -z "$GL_REPO_URL" ] || [ -z "$GL_TOKEN" ]; then
+            echo "Faltan los secrets GL_REPO_URL o GL_TOKEN en este repositorio."
+            exit 1
+          fi
+          git -c http.extraheader="Authorization: Bearer ${GL_TOKEN}" push --mirror "$GL_REPO_URL"

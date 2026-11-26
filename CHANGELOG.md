@@ -1,0 +1,19 @@
+# Changelog
+
+Todas las versiones destacadas de este proyecto se documentan en este archivo.
+
+## [v1.0.0] - 2026-11-26
+
+### Agregado
+
+- Estructura obligatoria del repositorio: `.gitattributes`, `.gitignore`, `LICENSE`, `README.md`, `CHANGELOG.md`, `src/` y `capturas/`.
+- `src/main.cpp` con el motor base de la Actividad 8: clases `Nave`, `Asteroide` y `Bala`, controles WASD, disparo con ESPACIO, colisiones y HUD con el nombre del piloto.
+- Funcionalidad extra: sistema de puntaje (+10 por asteroide destruido) y récord persistente en `record_puntaje.txt`.
+- Build estático (`-static -static-libgcc -static-libstdc++`) para que el ejecutable no dependa de `libstdc++-6.dll` ni de otros DLL de MinGW.
+- Captura de evidencia `capturas/combate_consola.png`.
+- Workflow de GitHub Actions (`sync-gitlab.yml`) para reflejar automáticamente el repositorio en GitLab.
+
+### Cambiado
+
+- Encapsulamiento reforzado: el constructor de `Nave` rechaza vidas negativas y `reducirVida()` nunca baja de cero.
+- Se liberan los asteroides reemplazados para evitar fugas de memoria.
